@@ -1,0 +1,121 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Bluetooth Headphone",
+      "brand": "SoundMax",
+      "category": "Electronics",
+      "price": 69.99,
+      "stock": 25,
+      "rating": 4.5,
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e",
+      "description": "High-quality wireless headphones with noise cancellation and 20-hour battery life."
+    },
+    {
+      "id": 2,
+      "name": "Smart Fitness Watch",
+      "brand": "FitPulse",
+      "category": "Wearables",
+      "price": 89.99,
+      "stock": 18,
+      "rating": 4.3,
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30",
+      "description": "Track your heart rate, steps, sleep, and workouts with this stylish smartwatch."
+    },
+    {
+      "id": 3,
+      "name": "Tom & Jerry Keyboard",
+      "brand": "KeyStorm",
+      "category": "Accessories",
+      "price": 74.5,
+      "stock": 12,
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae",
+      "description": "RGB backlit mechanical keyboard with blue switches for gaming enthusiasts."
+    },
+    {
+      "id": 4,
+      "name": "Portable Power Bank 20000mAh",
+      "brand": "ChargeUp",
+      "category": "Mobile Accessories",
+      "price": 39.99,
+      "stock": 30,
+      "rating": 4.4,
+      "image": "https://images.unsplash.com/photo-1580894908361-967195033215",
+      "description": "Fast-charging power bank with dual USB output and USB-C support."
+    },
+    {
+      "id": 5,
+      "name": "4K Ultra HD Monitor",
+      "brand": "ViewPro",
+      "category": "Monitors",
+      "price": 299.99,
+      "stock": 10,
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1527443154391-507e9dc6c5cc",
+      "description": "27-inch 4K UHD monitor with vivid colors and ultra-thin bezel design."
+    }
+  ],
+  "books": [
+    {
+      "id": 1,
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "category": "Self Help",
+      "price": 14.99,
+      "stock": 20,
+      "rating": 4.8,
+      "pages": 320,
+      "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "description": "A practical guide to building good habits and breaking bad ones."
+    },
+    {
+      "id": 2,
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "category": "Fiction",
+      "price": 10.5,
+      "stock": 15,
+      "rating": 4.7,
+      "pages": 208,
+      "image": "https://images.unsplash.com/photo-1524985069026-dd778a71c7b4",
+      "description": "A timeless novel about following your dreams and destiny."
+    },
+    {
+      "id": 3,
+      "title": "Clean Code",
+      "author": "Robert C. Martin",
+      "category": "Programming",
+      "price": 32.99,
+      "stock": 10,
+      "rating": 4.9,
+      "pages": 464,
+      "image": "https://images.unsplash.com/photo-1516979187457-637abb4f9353",
+      "description": "A handbook of agile software craftsmanship for developers."
+    },
+    {
+      "id": 4,
+      "title": "Rich Dad Poor Dad",
+      "author": "Robert T. Kiyosaki",
+      "category": "Finance",
+      "price": 12.99,
+      "stock": 18,
+      "rating": 4.6,
+      "pages": 336,
+      "image": "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "description": "A classic book on money mindset and financial education."
+    },
+    {
+      "id": 5,
+      "title": "Harry Potter and the Sorcerer's Stone",
+      "author": "J.K. Rowling",
+      "category": "Fantasy",
+      "price": 16.99,
+      "stock": 25,
+      "rating": 4.9,
+      "pages": 309,
+      "image": "https://images.unsplash.com/photo-1544947950-fa07a98d237f",
+      "description": "The magical beginning of Harry Potter's adventure at Hogwarts."
+    }
+  ]
+}
